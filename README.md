@@ -1,8 +1,8 @@
 # Game SIGINT
 
-![Version](https://img.shields.io/badge/version-1.2-2ea44f)
+![Version](https://img.shields.io/badge/version-1.3-2ea44f)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6)
-![Languages](https://img.shields.io/badge/languages-EN%20%7C%20ID%20%7C%20JA-c0392b)
+![Languages](https://img.shields.io/badge/languages-EN%20%7C%20ID%20%7C%20JA%20%7C%20ZH-c0392b)
 
 **An 8-bit flavoured signals intelligence (SIGINT) simulation in a single `.exe`.**
 Created by **Octacons / YD1RUH**.
@@ -34,7 +34,8 @@ command. Every attempt is randomised, so answers cannot be memorised.
 - Optional connection to `rotctld` and `rigctld` (Hamlib).
 - A briefcase with 11 short training modules.
 - Signal audio and 5 lo-fi tracks.
-- English, Indonesian and Japanese, with adjustable font size.
+- English, Indonesian, Japanese and Simplified Chinese, with adjustable font size.
+- Progress and settings are saved automatically.
 
 ## Screenshots
 
@@ -52,18 +53,18 @@ command. Every attempt is randomised, so answers cannot be memorised.
 
 ## Download and play
 
-1. Download [SIGINT-v1.2-win64.zip](SIGINT-v1.2-win64.zip) (open the file, then press **Download raw file**).
+1. Download [SIGINT-v1.3-win64.zip](SIGINT-v1.3-win64.zip) (open the file, then press **Download raw file**).
 2. Extract it and run `SIGINT.exe`.
 
 Requirements:
 
 - 64-bit Windows 10 or 11.
 - Microsoft Edge WebView2 Runtime (included in Windows 11).
-- Japanese text uses a Japanese font that ships with Windows.
+- Japanese and Chinese text use fonts that ship with Windows.
 
 The executable is not code-signed, so Windows SmartScreen may show a warning. On first run
-the game writes a helper file and its cache to `%LOCALAPPDATA%\SigintGame`. Progress is not
-saved.
+the game writes a helper file and its cache to `%LOCALAPPDATA%\SigintGame`. Progress and
+settings are saved automatically to `save.txt` in that folder; delete that file to start over.
 
 ## Controls
 
@@ -72,7 +73,7 @@ saved.
 | `1` `2` `3` `4` or click a monitor | SDR, Demodulator, Geospatial, Email |
 | `5` or click the briefcase | Training modules |
 | `Esc` | Back to the room |
-| `ID` `EN` `日本` | Change language |
+| Language list (top bar) | Indonesia, English, 日本語, 中文 |
 | Click the coffee / "Drink coffee" | Restore focus |
 | Click the radio / "Lo-fi", `<<` `>>` | Music on or off, change track |
 | "Music volume", "Font size" | Sound and display settings |
